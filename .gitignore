@@ -1,0 +1,27 @@
+# Arquivos compilados
+*.o
+*.out
+*.exe
+*.a
+
+# Executáveis
+vinicius_mariano_interdisciplinar_afd_email
+vinicius_mariano_interdisciplinar_afd_ip
+
+# Arquivos de saída
+*.saida
+
+# Arquivos gerados
+*.swp
+*.swo
+*~
+.DS_Store
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+
+# Diretórios de build
+build/
+dist/
